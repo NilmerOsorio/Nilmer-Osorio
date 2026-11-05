@@ -57,7 +57,7 @@
 
 ### 🧰 DEVELOPMENT ENVIRONMENT
 
-![Dev Env](https://skillicons.dev/icons?i=vscode,idea,git,linux,github)
+![Dev Env](https://skillicons.dev/icons?i=vscode,idea,git,linux,windows,github)
 
 ---
 
