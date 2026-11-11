@@ -132,7 +132,7 @@
 
 ![GitHub Stats](https://ghstats.dev/api/card?username=NilmerOsorio)
 
-![Top Languages](https://ghstats.dev/api/langs?NilmerOsorioe=octocat)
+![Top Languages](https://ghstats.dev/api/langs?username=NilmerOsorio&layout=compact)
 
 ````
 📡 SYSTEM_LOG // FINAL OUTPUT 🧾
