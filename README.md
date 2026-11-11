@@ -132,7 +132,7 @@
 
 ![GitHub Stats](https://ghstats.dev/api/card?username=NilmerOsorio)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NilmerOsorio&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
+![Top Languages](https://ghstats.dev/api/langs?NilmerOsorioe=octocat)
 
 ````
 📡 SYSTEM_LOG // FINAL OUTPUT 🧾
